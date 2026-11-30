@@ -12,11 +12,11 @@ The interface shared by the learning-to-optimize methods of the
 datasets and the method-dispatched pipeline. It depends only on JuMP, MathOptInterface and standard libraries, so
 method packages can depend on it without pulling in a machine-learning framework.
 
-Install it from this repository (it is not registered yet):
+Install it from the General registry:
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OCore")
+Pkg.add("L2OCore")
 ```
 
 Most users install [LearningToOptimize.jl](../../README.md), which re-exports L2OCore. The
