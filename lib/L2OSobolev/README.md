@@ -21,12 +21,11 @@
 ## Installation
 
 `L2OSobolev` lives in `lib/L2OSobolev` of the LearningToOptimize.jl repository and depends on `L2OCore`
-(`lib/L2OCore`). Neither is registered yet; install L2OCore first, then L2OSobolev, on any Julia version from 1.10:
+(`lib/L2OCore`), which Pkg installs with it. Install it from the General registry on any Julia version from 1.10:
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OCore")
-Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OSobolev")
+Pkg.add("L2OSobolev")
 ```
 
 Derivative labels from DiffOpt and exact proxy derivatives are package extensions. The example below also needs
