@@ -30,7 +30,7 @@ subpackage first and then the main package, on any Julia version from 1.10:
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OCore")
+Pkg.add("L2OCore")
 Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl")
 ```
 
@@ -125,7 +125,7 @@ method = SobolevRegularized(SupervisedMSE(); weight = 1.0, mask = RandomMask(0.1
 ```
 
 wraps value supervision; any other primal or primal-dual method can be wrapped the same way. Install it with
-`Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OSobolev")` after
+`Pkg.add("L2OSobolev")` after
 L2OCore. A complete, runnable example with Lux is in the [L2OSobolev README](lib/L2OSobolev/README.md); for
 Flux models use `backend = ZygoteNestedAD()`.
 

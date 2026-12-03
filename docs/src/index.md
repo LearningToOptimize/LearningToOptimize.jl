@@ -29,7 +29,7 @@ subpackage first and then the main package, on any Julia version from 1.10:
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OCore")
+Pkg.add("L2OCore")
 Pkg.add(url = "https://github.com/LearningToOptimize/LearningToOptimize.jl")
 ```
 
