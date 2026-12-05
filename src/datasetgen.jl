@@ -235,7 +235,7 @@ end
 Update the value of a parameter in a JuMP model.
 """
 function update_model!(::Type{POIParamaterType}, model::JuMP.Model, p::VariableRef, val)
-    return MOI.set(model, POI.ParameterValue(), p, val)
+    return JuMP.set_parameter_value(p, val)
 end
 
 function update_model!(::Type{JuMPNLPParameterType}, model::JuMP.Model, p::VariableRef, val)

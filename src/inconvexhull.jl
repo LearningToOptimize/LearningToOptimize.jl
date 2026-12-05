@@ -44,7 +44,7 @@ function inconvexhull(
     in_convex_hull = Vector{Bool}(undef, m)
     for i = 1:m
         # Set the test set parameters
-        MOI.set.(model, POI.ParameterValue(), test_set_params, test_set[i, :])
+        JuMP.set_parameter_value.(test_set_params, test_set[i, :])
 
         # solve the model
         optimize!(model)
