@@ -151,7 +151,7 @@ end
 # set binary variables
 function set_binary_variables!(inner_model::JuMP.Model, u_inner, vals)
     for (i, to_var) in enumerate(u_inner)
-        MOI.set(inner_model, POI.ParameterValue(), to_var, vals[i])
+        JuMP.set_parameter_value(to_var, vals[i])
     end
 end
 
