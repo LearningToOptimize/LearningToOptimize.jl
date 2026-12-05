@@ -20,7 +20,11 @@ using MLJFlux
 using Flux
 using Flux: @functor
 using Random
-import MLJFlux.train!
+@static if isdefined(MLJFlux, :train!)
+    import MLJFlux: train!
+else
+    function train! end
+end
 using Optimisers
 
 export ArrowFile,
