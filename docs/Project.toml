@@ -16,7 +16,20 @@ Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 Zygote = "e88e6eb3-aa80-5325-afca-941959d7151f"
 
 [compat]
+ComponentArrays = "0.15"
+DiffOpt = "0.6"
 Documenter = "1"
+Flux = "0.16"
+HiGHS = "1"
+JuMP = "1"
+L2OCore = "0.1"
+L2OSobolev = "0.1"
+LearningToOptimize = "1"
+Literate = "2"
+Lux = "1"
+Optimisers = "0.4"
+Statistics = "1"
+Zygote = "0.7"
 
 [sources]
 L2OCore = {path = "../lib/L2OCore"}
